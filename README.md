@@ -3,7 +3,7 @@
 My name is Orlaith Connolly, I'm a Computing for Business final year student in Dublin City University (1.1 in 1st, 2nd and 3rd year). I have also previously completed a Software Developer/Engineer internship within PwC, where I built a AI chatbot end to end, autmoated daily workflows with selenium and assisted with internal platform/tool  migrations
 
 ## Roles I'm Interested In
-Looking for **graduate roles in data, IT and cyber security** (2027).
+Looking for **graduate roles in data, IT, software dev/emgineering and cyber security** (2027).
 
 ## Tech Stack 
 | Skills | Tools |
